@@ -1,0 +1,8 @@
+{
+  "identity": "Dex",
+  "email": "johnhanouneh@gmail.com",
+  "heartbeat": 10,
+  "mode": "Overlord",
+  "daemon": true,
+  "link_to_mirrornet": true
+}
